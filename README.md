@@ -15,4 +15,4 @@ Serve the static site from its document root with `python3 -m http.server 8080 -
 
 ## Deployment
 
-Vercel project `tsp-101` serves [tsp-101.vercel.app](https://tsp-101.vercel.app/). The output directory is `dist`. No build command, dependencies or environment variables are required. The original TSP-01 site is maintained separately.
+Vercel project `tsp-101` serves [tsp-101.vercel.app](https://tsp-101.vercel.app/). Vercel tracks the `main` branch of [Connextium/TSP-101](https://github.com/Connextium/TSP-101) for production deployments. The output directory is `dist`. No build command, dependencies or environment variables are required. The original TSP-01 site is maintained separately.
